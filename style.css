@@ -1,0 +1,162 @@
+*,
+*::before,
+*::after {
+	margin: 0;
+	padding: 0;
+	box-sizing: border-box;
+}
+
+html {
+	scroll-behavior: smooth;
+}
+
+a {
+	text-decoration: none;
+	color: inherit;
+}
+
+img {
+	display: block;
+	max-width: 100%;
+}
+
+header {
+	display: flex;
+	justify-content: space-between;
+	align-items: center;
+	background-color: #d46247;
+}
+
+.container {
+	max-width: 1200px;
+	margin: 0 auto;
+	padding: 0 48px;
+	display: flex;
+	justify-content: space-between;
+	align-items: center;
+}
+
+header nav ul {
+	list-style: none;
+	display: flex;
+	gap: 32px;
+}
+
+.heder-link {
+	color: white;
+	font-size: 16px;
+	font-weight: 700;
+}
+
+header img {
+	width: 60px;
+}
+
+/* !!! СЕКЦІЯ ГЕРОЙ */
+
+.hero {
+	padding: 64px 0;
+	background-color: #fee9cb;
+}
+
+.hero-container {
+	gap: 64px;
+}
+
+.hero img {
+	width: 480px;
+	border-radius: 12px;
+	box-shadow: 5px 5px 10px 2px rgb(0, 0, 0, 0.3);
+}
+
+.hero h1 {
+	font-size: 40px;
+	color: #714b3a;
+	margin-bottom: 24px
+}
+
+.hero p {
+	font-size: 17px;
+}
+
+/* !!! СЕКЦІЯ ПРО ТІСТО */
+
+.dough {
+	padding: 64px 0;
+	background-color: #faa775;
+}
+
+.dough-container {
+	gap: 64px;
+}
+
+.dough h2 {
+	font-size: 32px;
+	color: #714b3a;
+	margin-bottom: 24px
+}
+
+.dough ul {
+	padding-left: 32px;
+	margin-bottom: 16px;
+	font-size: 17px;
+}
+
+.dough p {
+	font-size: 17px;
+}
+
+.dough img {
+	width: 380px;
+	border-radius: 12px;
+	box-shadow: 5px 5px 10px 2px rgb(0, 0, 0, 0.3);
+}
+
+/* !!! СЕКЦІЯ ПРО ІНГРІДІЄНТИ */
+
+.ingrediients {
+	padding: 64px 0;
+	background-color: #fee9cb;
+}
+
+.ingrediients-container {
+	gap: 64px;
+}
+
+.ingrediients img {
+	width: 480px;
+	border-radius: 12px;
+	box-shadow: 5px 5px 10px 2px rgb(0, 0, 0, 0.3);
+}
+
+.ingrediients h2 {
+	font-size: 32px;
+	color: #714b3a;
+	margin-bottom: 24px
+}
+
+.ingrediients ul {
+	padding-left: 32px;
+	margin-bottom: 16px;
+	font-size: 17px;
+}
+
+.ingrediients p {
+	font-size: 17px;
+}
+
+/* !!! FOOTER */
+
+foter {
+	padding: 24px 0;
+    background-color: #d46247;
+}
+
+.footer-container {
+	justify-content: center;
+}
+
+footer p {
+	color: white;
+	font-size: 18px;
+}
